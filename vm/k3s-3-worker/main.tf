@@ -1,6 +1,6 @@
 module "k3s_3_worker" {
   source            = "../../modules/vm"
-  clone_vm_id       = 3000
+  clone_vm_id       = 3001
   clone_node_name   = "pve3"
   node_name         = "pve3"
   vm_id             = 606
