@@ -6,8 +6,8 @@ module "archivebox" {
   hostname           = "archivebox"
   vm_id              = 211
   cores              = 2
-  memory             = 1024
-  swap               = 512
+  memory             = 3072
+  swap               = 1024
   disk_size          = 64
   datastore_id       = "local-zfs2"
   create_os_template = false
