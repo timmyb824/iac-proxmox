@@ -2,6 +2,7 @@ module "patchmon" {
   source = "../../modules/lxc"
 
   hostname           = "patchmon"
+  node_name          = "pve3"
   vm_id              = 216
   cores              = 2
   memory             = 2048
