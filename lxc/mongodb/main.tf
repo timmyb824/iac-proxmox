@@ -2,6 +2,7 @@ module "mongodb" {
   source = "../../modules/lxc"
 
   hostname           = "mongodb"
+  node_name          = "pve3"
   vm_id              = 200
   cores              = 1
   memory             = 1024

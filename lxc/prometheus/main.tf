@@ -2,6 +2,7 @@ module "prometheus" {
   source = "../../modules/lxc"
 
   hostname           = "prometheus"
+  node_name          = "pve3"
   vm_id              = 203
   cores              = 1
   memory             = 3072
